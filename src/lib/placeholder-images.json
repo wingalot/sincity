@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "A futuristic city skyline with neon lights, representing a gaming world.",
+      "imageUrl": "https://images.unsplash.com/photo-1640955011254-39734e60b16f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmdXR1cmlzdGljJTIwZ2FtaW5nfGVufDB8fHx8MTc3MDQ5NjQyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "futuristic gaming"
+    },
+    {
+      "id": "game-1",
+      "description": "Cover art for a sci-fi adventure game.",
+      "imageUrl": "https://images.unsplash.com/photo-1762441112136-4dfc6edf58e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzY2ktZmklMjBnYW1lfGVufDB8fHx8MTc3MDQ4MjQ2NHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sci-fi game"
+    },
+    {
+      "id": "game-2",
+      "description": "Cover art for a fantasy RPG game.",
+      "imageUrl": "https://images.unsplash.com/photo-1706804653497-1b43f7cc68ef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZmFudGFzeSUyMGdhbWV8ZW58MHx8fHwxNzcwNDcyMTQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fantasy game"
+    },
+    {
+      "id": "game-3",
+      "description": "Cover art for a racing game.",
+      "imageUrl": "https://images.unsplash.com/photo-1770023940293-8b14681e8cfd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxyYWNpbmclMjBnYW1lfGVufDB8fHx8MTc3MDQ5NjQyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "racing game"
+    },
+    {
+      "id": "event-1",
+      "description": "Promotional image for a live esports tournament.",
+      "imageUrl": "https://images.unsplash.com/photo-1759701547467-a54a5e86a4f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxlc3BvcnRzJTIwdG91cm5hbWVudHxlbnwwfHx8fDE3NzA0OTM4NzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "esports tournament"
+    }
+  ]
 }
